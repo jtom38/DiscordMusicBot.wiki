@@ -110,3 +110,7 @@ Alpha Commands
 	* Example: !blRemove youtube.com/watch
 	* Alias Commands: !blr
 	* Permissions: @Mods
+* !serverids
+* !setGroupDefault
+* !setGroupMods
+* !setGroupAdmin
