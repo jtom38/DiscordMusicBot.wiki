@@ -1,4 +1,4 @@
-0.1.4
+0.0.4
 * Added !np remove
  * Removes the current track from the library list
 * Changed the queue system
